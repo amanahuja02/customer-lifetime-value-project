@@ -41,7 +41,8 @@ The project focuses on:
 ---
 
 ## Dashboard Preview
-(Add your dashboard screenshot here)
+<img width="986" height="538" alt="dashboard_screenshot" src="https://github.com/user-attachments/assets/8f8f0ec8-eaa3-4f97-9847-b8083629a4f0" />
+
 
 ---
 
